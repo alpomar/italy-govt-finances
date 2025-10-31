@@ -1,6 +1,5 @@
-package dev.fp.italygov.util;
+package dev.fp.italygov.core;
 
-import dev.fp.italygov.core.HtmlParser;
 import org.junit.jupiter.api.Test;
 
 import static org.junit.jupiter.api.Assertions.*;

@@ -1,6 +1,5 @@
-package dev.fp.italygov.util;
+package dev.fp.italygov.core;
 
-import dev.fp.italygov.core.SiteDownloader;
 import org.junit.jupiter.api.*;
 import java.nio.file.*;
 import java.io.IOException;
