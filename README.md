@@ -1,13 +1,13 @@
 # Italy Government Finances
 
-A Java-based project for analysing Italian government financial data from 1998 to 2011. 
+A Java-based project for analysing Italian government financial data from 1998 onwards. 
 
 ## Overview
 
 This tool retrieves HTML reports and outputs specific data of interest from various Italian municipalities, including:
 - City balance sheets
 - Provincial financial reports
-- Historical financial data spanning from 1998 to 2011
+- Historical financial data spanning from 1998 onwards
 
 ## Prerequisites
 
