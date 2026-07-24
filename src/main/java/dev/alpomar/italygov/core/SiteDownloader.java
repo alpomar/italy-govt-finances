@@ -1,4 +1,4 @@
-package dev.fp.italygov.core;
+package dev.alpomar.italygov.core;
 
 import java.net.URI;
 import java.net.http.HttpClient;

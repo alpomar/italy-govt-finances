@@ -1,6 +1,6 @@
-package dev.fp.italygov.config;
+package dev.alpomar.italygov.config;
 
-import dev.fp.italygov.model.Entity;
+import dev.alpomar.italygov.model.Entity;
 
 import java.util.List;
 

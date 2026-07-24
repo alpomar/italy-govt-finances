@@ -1,10 +1,10 @@
-package dev.fp.italygov;
+package dev.alpomar.italygov;
 
-import dev.fp.italygov.config.Config;
-import dev.fp.italygov.core.FileManager;
-import dev.fp.italygov.core.HtmlParser;
-import dev.fp.italygov.core.SiteDownloader;
-import dev.fp.italygov.model.Entity;
+import dev.alpomar.italygov.config.Config;
+import dev.alpomar.italygov.core.FileManager;
+import dev.alpomar.italygov.core.HtmlParser;
+import dev.alpomar.italygov.core.SiteDownloader;
+import dev.alpomar.italygov.model.Entity;
 
 import java.io.File;
 import java.io.FileWriter;

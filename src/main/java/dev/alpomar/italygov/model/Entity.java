@@ -1,4 +1,4 @@
-package dev.fp.italygov.model;
+package dev.alpomar.italygov.model;
 
 public class Entity {
 
